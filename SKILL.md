@@ -61,6 +61,13 @@ End-to-end, **100% monetization-safe** USA personal finance Shorts production pi
 3. **Archive Raw Proof:** Retain `vo_raw.wav`, `words.json`, `scenes.json`, `scene.html`, `prepare_audio.py`, and `render.py` in each episode folder for YPP verification.
 
 ## Fast Render & Audio Pipeline
+0. **Interactive Intake & Real-Time Google Trend Discovery (Mandatory First Step):**
+   - **If invoked without a topic (`/finance-logic-usa`):**
+     1. First ask the user **1 short question**: *"Kis type ki Finance Logic USA video chahiye?"* (Options: **1. Investing & Stocks**, **2. Saving, HYSA & Credit Cards**, **3. Taxes, 401(k) & Retirement**, **4. Money Mistakes & Inflation**, **5. Today's Top Trending USA Finance News**).
+     2. Immediately run a **real-time Google/web search (`search_web`)** for the most-searched, currently trending USA personal finance queries in that category right now (current month/year).
+     3. Present **5 high-search-volume trending topic ideas** (each with a 1-line hook + why people are searching it right now) and wait for the user to pick `1–5` before writing the script.
+   - **If invoked with a topic (`/finance-logic-usa <topic>`):**
+     - Run a quick real-time `search_web` lookup to pull the **latest live US numbers** (current HYSA APY, latest US CPI inflation %, Fed rate, or IRS 401(k)/IRA limits) so every stat shown on screen is accurate and current.
 1. **Script (`28–40s`, ~85–115 words):**
    - `0–4s`: Punchy money question or costly mistake hook.
    - `4–15s`: Real math / mistake / hidden trap with animated chart or erosion bar.
