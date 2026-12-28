@@ -13,19 +13,17 @@
 
 ---
 
-## What It Builds
+## What It Builds (8-Stage Interactive Studio Workflow)
 
-Give your AI coding agent a single prompt like:
-> `/finance-logic-usa Emergency Fund vs Investing`
-
-And it automatically produces:
-1. **Tight 28–40s Hook-First Script** engineered for USA personal finance retention.
-2. **Cloned / Studio Narration + Word-Level Timestamps** (VoiceStudio MCP + Faster-Whisper alignment).
-3. **Emerald-Gold Editorial Motion Graphics** — split comparison cards, animated crash/compounding charts, inflation erosion meters, and HYSA progress blocks rendered deterministically via HTML5 Canvas + Playwright + FFmpeg (`~35–40s` render time).
-4. **10-Pose Animated Editorial Host Overlay** — waist-up transparent cutout analyst anchored to alternating bottom corners with subtle breathing/sway motion and beat-synced emotional poses.
-5. **Auto-Fit Word-Synced Captions** — bold `56px` gold-highlighted captions with automatic max-width scaling (`≤860px`) so text never overflows the frame.
-6. **Signature Finance Audio Mastering (`-14 LUFS`)** — warm editorial BGM with speech-triggered sidechain ducking + finance SFX (money chimes, warning thuds, crisp UI pops).
-7. **Matching 9:16 High-CTR Thumbnail + USA SEO Packaging** (Title, Description, Tags, Pinned Comment).
+Invoke `/finance-logic-usa` and the skill walks you step-by-step through a complete broadcast studio pipeline:
+1. **Live Google Trends Topic Discovery** — pulls **10–12 trending USA finance questions** with live search interest metrics.
+2. **Aspect Ratio Choice** — Mobile/Reels/Shorts (`9:16`, `1080×1920`) or Desktop/Long-Form (`16:9`, `1920×1080`).
+3. **Duration + Smart Retention Advice** — `1, 2, 3, 5, or 5–10 min` with proactive runtime recommendations per topic.
+4. **Voice Choice** — AI / Cloned voice (VoiceStudio) or your own recorded WAV/MP3 narration.
+5. **100% Humanized Script Approval Gate** — conversational, non-AI-sounding script reviewed & refined with you **before** rendering.
+6. **Emerald-Gold Motion Graphics + 10-Pose Animated Host + Safety Audit** — deterministic Canvas/Playwright/FFmpeg render (`-14 LUFS`, signature finance SFX, auto-fit captions) followed by a YouTube & Facebook monetization safety + views readiness audit.
+7. **On-Demand YouTube & Facebook Packaging** — Titles, Keywords, Tags, Viral Thumbnails (`9:16` / `16:9`), Descriptions, and Hashtags.
+8. **Upload Timing & Trend Lifespan Forecast** — best US/IST upload window + how many days the trend will stay hot.
 
 ---
 
