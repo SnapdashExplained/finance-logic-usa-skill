@@ -3,15 +3,17 @@ name: finance-logic-usa
 description: >-
   Dedicated interactive USA personal finance & investing video studio
   exclusively for Finance Logic USA (9:16 Shorts/Reels or 16:9 YouTube/Facebook,
-  1–10 min). Includes live Google Trends 10–12 topic discovery, platform target
+  1–10 min). Starts by letting you choose between Explainer Infographic style
+  (emerald-gold motion graphics + 10-pose host) or AniDoodle illustrated style,
+  followed by live Google Trends 10–12 topic discovery, platform target
   selection (Facebook/Instagram, YouTube, or Both — generating two separate
   platform-safe BGM masters from FinanceLogic USA Brand Assets), smart duration
   recommendations, custom VoiceStudio voice artist (Andrew US Natural), 100%
-  humanized script approval gate, emerald-gold editorial motion graphics with
-  10-pose animated host, 15-beat FinTech SFX, strict mandatory AV/SFX/visual
-  sync verification before delivery, separate YouTube & Facebook/IG packaging +
-  viral thumbnails, and upload timing + trend lifespan forecasts. Use whenever
-  the user invokes "/finance-logic-usa" or asks for a Finance Logic USA video.
+  humanized script approval gate, 15-beat FinTech SFX, strict mandatory
+  AV/SFX/visual sync verification before delivery, separate YouTube &
+  Facebook/IG packaging + viral thumbnails, and upload timing + trend lifespan
+  forecasts. Use whenever the user invokes "/finance-logic-usa" or asks for a
+  Finance Logic USA video.
 ---
 
 # Finance Logic USA — Dedicated Dual-Platform Video Studio (`/finance-logic-usa`)
@@ -38,55 +40,62 @@ End-to-end, **100% monetization-safe** USA personal finance video production stu
 
 ---
 
-## Mandatory 9-Stage Interactive Workflow (Follow Strictly in Order)
+## Mandatory 10-Stage Interactive Workflow (Follow Strictly in Order)
 
-### Stage 1 — Live Google Trends Topic Discovery (10–12 Topics)
+### Stage 1 — Visual Style Selection (FIRST QUESTION — 2 Options)
+- Before anything else, ask the user:
+  **"Ye Finance Logic USA video kis style mein banani hai?"**
+  1. **Explainer Infographic** *(Emerald-gold graphic design, motion animation, KPI cards, live charts + 10-pose Option #4 Editorial Host)*
+  2. **AniDoodle Style** *(Illustrated code-drawn 2D/3D explainer using the installed `anidoodle` skill at `C:\Users\user\.gemini\config\skills\anidoodle\SKILL.md`, paired with FinanceLogic USA's Andrew US Natural voice, platform-safe BGM libraries, 15-beat SFX, and strict AV sync verification)*
+- If the user picks **AniDoodle Style**, read `C:\Users\user\.gemini\config\skills\anidoodle\SKILL.md` before Stage 8 production so the visual engine follows AniDoodle's full craft while preserving all FinanceLogic USA audio, BGM, sync, and packaging gates.
+
+### Stage 2 — Live Google Trends Topic Discovery (10–12 Topics)
 - Run a **real-time Google Trends / web search (`search_web`)** for the hottest logical personal finance questions and trending USA finance topics right now.
 - Present a clean **10–12 topic table** with each topic's **live trend status / search demand & why Americans are searching it right now**.
 - Ask: **"In 10–12 topics mein se kaunsa topic select karna hai?"**
 
-### Stage 2 — Target Platform Selection (NEW — Mandatory Q&A)
+### Stage 3 — Target Platform Selection (Mandatory Q&A)
 - Ask: **"Ye video kis platform ke liye banani hai?"**
   1. **Facebook & Instagram** *(uses copyright-free BGM from `Brand Assets\facebook bgm\`)*
   2. **YouTube** *(uses copyright-free BGM from `Brand Assets\youtube bgm\`)*
   3. **Both (YouTube + Facebook & Instagram)** *(builds **TWO separate final MP4 masters** — `<Episode>_YouTube.mp4` with YouTube BGM + `<Episode>_Facebook_IG.mp4` with Facebook/IG BGM — sharing the exact same rendered video stream via lossless `-c:v copy` dual remux so zero extra render time!)*
 
-### Stage 3 — Aspect Ratio Selection (`9:16` vs `16:9`)
+### Stage 4 — Aspect Ratio Selection (`9:16` vs `16:9`)
 - Ask: **"Mobile / Reels / Shorts (`9:16`, `1080×1920`) mein banana hai ya Desktop / Long-Form (`16:9`, `1920×1080`) mein?"**
 
-### Stage 4 — Duration Selection + Smart Retention Recommendation
+### Stage 5 — Duration Selection + Smart Retention Recommendation
 - Ask desired length: **`1 min`**, **`2 min`**, **`3 min`**, **`5 min`**, or **`5–10 min` (`8 / 9 / 10 min`)**.
 - **Proactively recommend the best runtime** for the chosen topic so retention stays high, and lock the user's final choice.
 
-### Stage 5 — Voiceover Confirmation
+### Stage 6 — Voiceover Confirmation
 - Confirm using the user's locked custom VoiceStudio voice artist (**Andrew US Natural** / cloned voice), or ask if they want to upload their own recorded WAV/MP3 for this episode.
 
-### Stage 6 — 100% Humanized Script & Approval Gate (MANDATORY BEFORE RENDER)
+### Stage 7 — 100% Humanized Script & Approval Gate (MANDATORY BEFORE RENDER)
 - Pull **latest live US numbers** via `search_web` (current HYSA APY, US CPI inflation %, Fed rate, IRS 401(k)/IRA limits).
-- Write a **100% humanized, natural conversational script** (zero AI clichés, sharp pattern-interrupt hook, lived-in US paycheck math, beat-by-beat 10-pose emotion tags).
+- Write a **100% humanized, natural conversational script** (zero AI clichés, sharp pattern-interrupt hook, lived-in US paycheck math, beat-by-beat emotion/visual cues).
 - **Show the full script FIRST and wait for explicit approval** before generating voiceover or rendering video.
 
-### Stage 7 — Dual-Platform Production + STRICT Mandatory AV/SFX/Visual Sync Audit
-- Render the `9:16` or `16:9` H.264 video stream with emerald-gold editorial motion graphics, 10-pose animated host, and auto-fit word-synced captions.
+### Stage 8 — Dual-Platform Production + STRICT Mandatory AV/SFX/Visual Sync Audit
+- Render the `9:16` or `16:9` H.264 video stream in the chosen Stage 1 visual style (**Explainer Infographic** OR **AniDoodle**) with auto-fit word-synced captions.
 - Build platform-specific `-14 LUFS` (`TP ≤ -1.2 dBFS`) audio masters:
   - **YouTube Master:** VO (`-6 to -10 dB`) + sidechain-ducked YouTube BGM (`youtube bgm\`, `-26 to -32 dB`) + 15-beat FinTech SFX (`-16 to -22 dB`, `-2.5 dB` limiter) + dramatic 0.5s trap cutout + 0.35s end fade.
   - **Facebook/IG Master:** Exact same VO + 15-beat SFX + sidechain-ducked Facebook/IG BGM (`facebook bgm\`).
 - **MANDATORY SELF-VERIFICATION GATE (DO NOT DELIVER UNTIL ALL 4 PASS):**
   1. **AV Sync & Loudness Check (`ffprobe` + `ebur128`):** Confirm video/audio duration drift `< 0.1s`, `48kHz stereo AAC`, `-14 LUFS`, `True Peak ≤ -1.0 dBFS` on BOTH MP4s.
-  2. **Beat & SFX Alignment Check:** Confirm every scene cut, dollar counter roll, chart reveal, and trap cutout lands on the exact `words.json` timestamp with zero dead silence gaps (`< -30 dB`).
+  2. **Beat & SFX Alignment Check:** Confirm every scene cut, dollar counter roll, chart/illustration reveal, and trap cutout lands on the exact `words.json` timestamp with zero dead silence gaps (`< -30 dB`).
   3. **Visual & Expression Sync Check (`read_file` keyframes from every scene):**
-     - Verify host expression matches the exact spoken emotion on every opening and mid-video beat (no mismatched or overly long static emotion).
+     - Verify host expression / AniDoodle visual matches the exact spoken emotion on every opening and mid-video beat.
      - Verify ZERO text overlap on KPI cards, toggles, or charts.
      - Verify auto-fit captions (`56px`, `maxWidth ≤ 860px` on 9:16 / `≤ 1480px` on 16:9) stay 100% inside safe margins.
   4. **Platform Monetization Safety Audit:** Confirm YouTube MP4 uses ONLY `youtube bgm\`, Facebook/IG MP4 uses ONLY `facebook bgm\`, 100% original visuals, zero watermarks/reused clips.
 - Only AFTER all 4 checks pass (fixing and re-rendering anything caught!), deliver **both verified MP4 files** (`_YouTube.mp4` and `_Facebook_IG.mp4`) + full Sync & Safety Audit report.
 
-### Stage 8 — Separate YouTube & Facebook/IG Viral Packaging (On Request)
+### Stage 9 — Separate YouTube & Facebook/IG Viral Packaging (On Request)
 - Ask whether to generate complete separate packaging for **YouTube** and **Facebook / Instagram**:
   - **YouTube:** `< 55 char` Title + alternatives, SEO Description, ~475-char US Finance Tags, Hashtags, Pinned Comment, and `9:16` / `16:9` Viral Thumbnail.
   - **Facebook / Instagram:** Hook-first Feed/Reel Caption, FB/IG Hashtags, First Comment engagement booster, and matching Thumbnail.
 
-### Stage 9 — Best Upload Time & Trend Lifespan Forecast
+### Stage 10 — Best Upload Time & Trend Lifespan Forecast
 - Deliver exact peak USA finance upload windows in **US EST/PST + IST** and an honest **Trend Lifespan Forecast** (peak window + secondary search wave).
 
 ---
