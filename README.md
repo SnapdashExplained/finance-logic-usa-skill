@@ -13,17 +13,18 @@
 
 ---
 
-## What It Builds (8-Stage Interactive Studio Workflow)
+## What It Builds (9-Stage Dual-Platform Studio Workflow)
 
-Invoke `/finance-logic-usa` and the skill walks you step-by-step through a complete broadcast studio pipeline:
+Invoke `/finance-logic-usa` and the skill walks you step-by-step through a complete dual-platform broadcast studio pipeline:
 1. **Live Google Trends Topic Discovery** — pulls **10–12 trending USA finance questions** with live search interest metrics.
-2. **Aspect Ratio Choice** — Mobile/Reels/Shorts (`9:16`, `1080×1920`) or Desktop/Long-Form (`16:9`, `1920×1080`).
-3. **Duration + Smart Retention Advice** — `1, 2, 3, 5, or 5–10 min` with proactive runtime recommendations per topic.
-4. **Voice Choice** — AI / Cloned voice (VoiceStudio) or your own recorded WAV/MP3 narration.
-5. **100% Humanized Script Approval Gate** — conversational, non-AI-sounding script reviewed & refined with you **before** rendering.
-6. **Emerald-Gold Motion Graphics + 10-Pose Animated Host + Safety Audit** — deterministic Canvas/Playwright/FFmpeg render (`-14 LUFS`, signature finance SFX, auto-fit captions) followed by a YouTube & Facebook monetization safety + views readiness audit.
-7. **On-Demand YouTube & Facebook Packaging** — Titles, Keywords, Tags, Viral Thumbnails (`9:16` / `16:9`), Descriptions, and Hashtags.
-8. **Upload Timing & Trend Lifespan Forecast** — best US/IST upload window + how many days the trend will stay hot.
+2. **Target Platform Choice** — **Facebook & Instagram**, **YouTube**, or **Both** *(automatically builds TWO separate platform-safe MP4 masters using YouTube-safe BGM for YouTube and Meta-safe BGM for Facebook/Instagram via lossless `-c:v copy` dual remux)*.
+3. **Aspect Ratio Choice** — Mobile/Reels/Shorts (`9:16`, `1080×1920`) or Desktop/Long-Form (`16:9`, `1920×1080`).
+4. **Duration + Smart Retention Advice** — `1, 2, 3, 5, or 5–10 min` with proactive runtime recommendations per topic.
+5. **Locked Voice Artist** — your custom VoiceStudio voice artist (**Andrew US Natural**) or your own uploaded narration.
+6. **100% Humanized Script Approval Gate** — conversational, non-AI-sounding script reviewed & refined with you **before** rendering.
+7. **Dual-Platform Production + Strict 4-Point Sync Audit** — emerald-gold motion graphics, 10-pose animated host, 15-beat FinTech SFX, `-14 LUFS` broadcast mix, followed by mandatory AV sync, SFX beat alignment, visual/expression keyframe review, and monetization safety verification **before delivery**.
+8. **Separate YouTube & Facebook/IG Packaging** — Titles, Keywords, Tags, Viral Thumbnails (`9:16` / `16:9`), Descriptions, and Hashtags.
+9. **Upload Timing & Trend Lifespan Forecast** — best US/IST upload window + how many days the trend will stay hot.
 
 ---
 
